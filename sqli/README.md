@@ -16,12 +16,12 @@ docker-compose up --build
 ### Tenter avec les payloads :
 
 ```bash
+admin' #
+admin'/*
+') or '1'='1--
 ' OR 1=1--
-
 ' OR '1'='1' --
-
 admin'--
-
 admin' OR '1'='1' --
 
 Username = un de ces, password = n'importe quoi.
